@@ -1,0 +1,20 @@
+menu "Daphile panel"
+
+config DAPHILE_LCD_Y_GAP
+    int "ST7789 column offset in landscape"
+    range 0 40
+    default 20
+
+config DAPHILE_LCD_ROTATE_180
+    bool "Flip the landscape display and five-way switch by 180 degrees"
+    default y
+
+config DAPHILE_LCD_BGR
+    bool "Use BGR element order"
+    default n
+
+config DAPHILE_LCD_INVERT
+    bool "Enable ST7789 display inversion"
+    default y
+
+endmenu
